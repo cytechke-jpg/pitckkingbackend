@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PitchKing Admin — Accounts</title>
+<link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="accounts.html">PITCH<span class="accent">KING</span> ADMIN</a>
+  <div class="nav">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="wallet.html">Wallet</a>
+    <a href="accounts.html" class="active">Raffle Accounts</a>
+    <a href="bets.html">Challenges</a>
+    <a href="settings.html">Settings</a>
+    <span id="adminUsername" style="color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;"></span>
+    <button class="logout" id="logoutBtn">Log out</button>
+  </div>
+</header>
+
+<main class="container">
+  <h1 class="page-title">▸ Raffle Accounts</h1>
+  <div id="alertBox"></div>
+
+  <div class="panel">
+    <p class="help" style="margin:0;">
+      <strong style="color:var(--cyan)">Raffle opens are now created, edited and deleted exclusively from the hidden frontend control panel.</strong><br/>
+      They live in your browser's storage and stay live even when this backend sleeps on Render's free plan — they only disappear when you delete them yourself.<br/><br/>
+      This page just shows any raffles the backend has been asked to remember for ticket-issuing (they may look empty right after a backend restart — that is normal, the frontend re-registers them automatically the moment a customer pays). Drawing winners and closing raffles is still available below on each existing account.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>Existing accounts</h2>
+    <div id="accountsList"><p class="help">Loading…</p></div>
+  </div>
+</main>
+
+<script src="js/admin.js"></script>
+<script src="js/accounts.js"></script>
+</body>
+</html>
